@@ -1,0 +1,16 @@
+{
+  "termStart": "2026-09-28",
+  "examSheets": [
+    {
+      "id": "2026-fall-midterm-engineering",
+      "kind": "Midterm",
+      "url": "https://dersprogramiyukle.atilim.edu.tr/20262027guzarasinav/muh/index_files/sheet001.htm"
+    },
+    {
+      "id": "2026-fall-midterm-service",
+      "kind": "Midterm",
+      "url": "https://dersprogramiyukle.atilim.edu.tr/20262027guzarasinav/servis/index_files/sheet001.htm"
+    }
+  ],
+  "notice": null
+}
